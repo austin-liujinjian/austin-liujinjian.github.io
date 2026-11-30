@@ -128,8 +128,8 @@ author_profile: true
       <p class="misc-text">
   I have long held a deep passion for reading, with broad interests in
   literature, history, and especially philosophy. These include traditional
-  Chinese philosophy—particularly the Four Books (<span class="misc-cn">四书</span>)
-  and the Five Classics (<span class="misc-cn">五经</span>)—as well as Western philosophy and classics, such as ancient Greek mythology and tragedy.
+  Chinese philosophy—particularly <span class="misc-cn">四书</span> (<i>Four Books</i>)
+  and the <span class="misc-cn">五经</span> (<i>Five Classics</i>)—as well as Western philosophy and classics, such as ancient Greek mythology and tragedy.
       </p>
       </div>
     </div>
