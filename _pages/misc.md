@@ -139,10 +139,9 @@ author_profile: true
       <span class="misc-dot">•</span>
       <div class="misc-content">
         <p class="misc-text">
-          Recently, I have become especially interested in studying the
-          <span class="misc-cn">易经</span> (I Ching), as well as the history of the Song dynasty
-          and the Southern Ming period.
-        </p>
+  Recently, I have become especially interested in studying the
+  <span class="misc-cn">易经</span> (<i>I Ching</i>), the Northern and Southern dynasties (AD 420–589), and the Southern Ming period (1644–1683).
+</p>
       </div>
     </div>
 
