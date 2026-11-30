@@ -151,7 +151,7 @@ author_profile: true
       <span class="cv-dot">•</span>
       <div class="cv-content">
         <p class="cv-text">
-          <span class="cv-title">Top 8 Student in Library Resource Usage</span> among all engineering schools,
+          <span class="cv-title">Top 8 Student in Library Resource Usage</span> among all engineering school students,
           Sichuan University, 2024.
         </p>
       </div>
