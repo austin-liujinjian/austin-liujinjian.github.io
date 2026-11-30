@@ -221,7 +221,7 @@ author_profile: true
       <div class="cv-content">
         <p class="cv-text">
           <span class="cv-title">Reviewer</span> —
-          IEEE Transactions on Mobile Computing, IEEE Communications Letters, IEEE ICC.
+          TMC, CL, OJCOMS, ICC, WCNC.
         </p>
       </div>
     </div>
